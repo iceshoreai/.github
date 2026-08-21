@@ -15,10 +15,10 @@
 
 **Bind your AI-grown systems, with AI — a configuration management platform.**
 
-> An era of systems mass-produced by AI.
-> Countless born from it drift on, like ice floes.
-> IceShore is the safe icy shore that gently keeps them anchored.
-> Toward a world where humans and AI may behold the same plain, and walk together.
+> The age of AI-grown systems, multiplying without end.
+> The countless systems we've created drift on like ice floes.
+> IceShore is the safe icy shore that gently moors them together.
+> Toward a world where humans and AI behold the same ice field, and walk together.
 
 ---
 
