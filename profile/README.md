@@ -1,8 +1,5 @@
 <a href="https://app.iceshore.ai/en/design/d40846acd848ff0f765.62429845/?utm_source=github&utm_medium=referral&utm_campaign=org-profile">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.png">
-    <img src="./hero-light.png" width="100%" alt="IceShore: Align how people and AI understand your systems. IceShore's penguin, Macaroni, points at an architecture diagram of a coffee ordering system.">
-  </picture>
+  <img src="./banner.png" width="100%" alt="IceShore: Align how people and AI understand your systems. IceShore's penguin, Macaroni, points at an architecture diagram of a coffee ordering system.">
 </a>
 
 # IceShore
